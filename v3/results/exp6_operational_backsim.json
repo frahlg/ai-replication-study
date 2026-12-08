@@ -1,0 +1,110 @@
+{
+  "dispatch_optimization": {
+    "days_observed": 319.0,
+    "baseline_observed_tonnes": 3230.4385720958808,
+    "baseline_annual_tonnes": 3696.2698395454436,
+    "policy_a_observed_tonnes": 3207.1554702246067,
+    "policy_b1_observed_tonnes": 3184.19405000531,
+    "policy_b2_observed_tonnes": 3161.386483147769,
+    "policy_a_load_share_savings": {
+      "saved_observed_tonnes": 23.283101871274084,
+      "saved_pct": 0.7207412043798191,
+      "annual_fuel_saved_tonnes": 26.640539758667842,
+      "annual_co2_avoided_tonnes": 82.95864080849165,
+      "annual_fuel_cost_saved_eur": 14652.296867267312,
+      "annual_eu_ets_saved_eur": 5807.104856594416,
+      "annual_total_economic_saved_eur": 20459.401723861727
+    },
+    "policy_b1_same_k_opt_engine_savings": {
+      "saved_observed_tonnes": 46.24452209057063,
+      "saved_pct": 1.4315245765706537,
+      "annual_fuel_saved_tonnes": 52.91301116946169,
+      "annual_co2_avoided_tonnes": 164.77111678170368,
+      "annual_fuel_cost_saved_eur": 29102.15614320393,
+      "annual_eu_ets_saved_eur": 11533.978174719257,
+      "annual_total_economic_saved_eur": 40636.13431792319
+    },
+    "policy_b2_uc_consolidation_savings": {
+      "saved_observed_tonnes": 69.05208894811176,
+      "saved_pct": 2.137545333459517,
+      "annual_fuel_saved_tonnes": 79.00944346727522,
+      "annual_co2_avoided_tonnes": 246.03540695709503,
+      "annual_fuel_cost_saved_eur": 43455.19390700137,
+      "annual_eu_ets_saved_eur": 17222.478486996653,
+      "annual_total_economic_saved_eur": 60677.67239399802
+    },
+    "hfo_only_subset_pct_saved_policy_b2": 1.9888788822228884,
+    "n_starts_baseline": 2881,
+    "n_starts_policy_b2": 1037,
+    "mean_aes_online_baseline": 1.5218143818169942,
+    "mean_aes_online_policy_b2": 1.4601267062895957
+  },
+  "causal_anomaly_monitor": {
+    "line13_oct3_detection_timestamp": "2014-10-03 00:30:00",
+    "line13_oct3_detection_latency_hours": 0.5,
+    "line13_oct3_18_unexplained_hfo_m3": 51.504641191807224,
+    "line13_oct3_18_unexplained_hfo_tonnes": 47.38426989646265,
+    "line13_oct3_18_unexplained_co2_tonnes": 147.55461645758467,
+    "line13_normal_months_alarm_rate_pct": 5.793732782369146,
+    "line13_dec_alarm_rate_pct": 4.6875,
+    "line24_aug_alarm_rate_pct": 9.106182795698924,
+    "line24_aug_first_alarm": "2014-08-03 11:00:00",
+    "line24_normal_months_alarm_rate_pct": 1.1363636363636365
+  },
+  "day_ahead_bunker_forecasting": {
+    "mean_daily_total_hfo_m3": 26.210919571944,
+    "fo_total_by_model": [
+      {
+        "model": "Chronos2_ZeroShot_Cov",
+        "rmse": 0.09365132005490374,
+        "mae": 0.06829081429378772,
+        "r2": 0.9803665818072391,
+        "picp_80": 0.8,
+        "pinball_mean": 0.023351435762745416,
+        "daily_sum_abs_err": 1.0061936343300233,
+        "daily_bunker_err_pct": 3.8388337790599554
+      },
+      {
+        "model": "Chronos2_ZeroShot_Univ",
+        "rmse": 0.47727449352903156,
+        "mae": 0.3312118441814446,
+        "r2": 0.5968635150571273,
+        "picp_80": 0.7473958333333333,
+        "pinball_mean": 0.1188926220143804,
+        "daily_sum_abs_err": 3.6288494999132426,
+        "daily_bunker_err_pct": 13.844800408290673
+      },
+      {
+        "model": "LightGBM_Lag_Cov",
+        "rmse": 0.09256029588345126,
+        "mae": 0.05648606142132687,
+        "r2": 0.9775638498270656,
+        "picp_80": 0.6020833333333333,
+        "pinball_mean": 0.02297109534479676,
+        "daily_sum_abs_err": 0.9394656560721261,
+        "daily_bunker_err_pct": 3.5842529427228644
+      },
+      {
+        "model": "Seasonal_Naive_24h",
+        "rmse": 0.5950221610119917,
+        "mae": 0.4018797595421832,
+        "r2": 0.28766212025770677,
+        "picp_80": NaN,
+        "pinball_mean": 0.2009398797710916,
+        "daily_sum_abs_err": 4.693936623010279,
+        "daily_bunker_err_pct": 17.9083248495968
+      },
+      {
+        "model": "TimesFM25_ZeroShot_Univ",
+        "rmse": 0.4602427764270157,
+        "mae": 0.3240826028234571,
+        "r2": 0.621144046905716,
+        "picp_80": 0.8333333333333334,
+        "pinball_mean": 0.11523437150043817,
+        "daily_sum_abs_err": 3.76842879446398,
+        "daily_bunker_err_pct": 14.377323863515578
+      }
+    ]
+  },
+  "elapsed_seconds": 69.65475082397461
+}

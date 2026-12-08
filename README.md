@@ -1,5 +1,24 @@
 # When AI Replicates Science
 
+**Version 3.0 (December 2026): Empirical Forensic Audit, Foundation-Model Ship Energy Twins & Operational Back-Simulation** *(by Fredrik Ahlgren & Gemini 4 Neon via Google Colab Tesla T4)*
+
+[![v3.0 Paper](https://img.shields.io/badge/v3.0%20Paper-IEEE%20PDF-red)](paper/v3_empirical_audit_study.pdf)
+[![v3.0 Blog](https://img.shields.io/badge/v3.0%20Blog-Audit%20%26%20Discovery-brightgreen)](blog/v3-meta-study-blog-post.md)
+[![v3.0 LinkedIn](https://img.shields.io/badge/v3.0%20LinkedIn-EN%20%26%20SV-blue)](blog/v3-linkedin-post.md)
+[![Original](https://img.shields.io/badge/Original-ECOS%202018-green)](paper/original_ahlgren_thern_2018.pdf)
+[![v2.0 Paper](https://img.shields.io/badge/v2.0%20Archive-Claude%20Opus%204.5-lightgrey)](paper/ai_replication_study.pdf)
+
+> **v3.0 Headline Summary:** Auditing the January 2026 Claude Opus 4.5 study against the recovered primary M/S *Birka Stockholm* telemetry (`n = 30,622`, bit-exact `8.88e-16` match between `raw_reading.mat` and `data1.xlsx`) exposes a synthetic **"Polynomial Mirage"**, **"Phantom Tables III & IV"** (4/6 claimed means outside 10-seed `[min, max]`, noise drop `22×` understated), an inverted `r2_score` bug and AE2/AE3 p. 4 misstatement in ECOS 2018, and `9×–34×` out-of-time tree collapse. Extending Fredrik Ahlgren's PhD-era deep-learning ship energy vision with **2026 Foundation Models (`TabICLv2` `R² = 0.99905`, zero-shot `Chronos-2` `R² = 0.9804`, `TimesFM 2.5`)**, **PI-NAM virtual per-engine flow meters** (`AE4` SFOC `218.89 ± 1.37 g/kWh`), and a **319-day counterfactual back-simulation** unlocks **79.0 t/yr HFO**, **246.0 t/yr CO₂**, and **EUR 60,678/yr** in verified operational savings plus **0.5 h** causal fault detection.
+
+- **v3.0 IEEE Paper:** [`paper/v3_empirical_audit_study.pdf`](paper/v3_empirical_audit_study.pdf) ([TeX source](paper/v3_empirical_audit_study.tex))
+- **v3.0 Blog & LinkedIn (EN/SV):** [`blog/v3-meta-study-blog-post.md`](blog/v3-meta-study-blog-post.md) · [`blog/v3-linkedin-post.md`](blog/v3-linkedin-post.md)
+- **v3.0 Code, Data, Checksums & Colab Logs:** [`v3/scripts/`](v3/scripts/) · [`v3/results/provenance_manifest.json`](v3/results/provenance_manifest.json) · [`v3/notebooks/colab_execution_log.ipynb`](v3/notebooks/colab_execution_log.ipynb) · [`v3/figures/`](v3/figures/)
+- **v3.0 Automated Number Verification:** `uv run --with pandas python v3/scripts/verify_paper_numbers.py`
+
+---
+
+## Historical Version 2.0 Archive (January 2026 — Claude Opus 4.5, Preserved Unmodified)
+
 **A meta-study on AI-driven scientific replication: Claude Code autonomously reproducing machine learning research**
 
 [![Paper](https://img.shields.io/badge/Paper-IEEE%20Format-blue)](paper/ai_replication_study.pdf)

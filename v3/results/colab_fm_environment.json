@@ -1,0 +1,23 @@
+{
+  "venv_fm": {
+    "torch": "2.15.0",
+    "tabicl": "2.2.1",
+    "chronos-forecasting": "3.0.0",
+    "timesfm": "3.0.2",
+    "huggingface-hub": null,
+    "transformers": "5.27.0"
+  },
+  "venv_ag": {
+    "autogluon.tabular": "1.6.3",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "xgboost": null,
+    "torch": "2.15.0"
+  },
+  "venv_tpot": {
+    "tpot": "1.1.0",
+    "stopit": "1.1.2",
+    "setuptools": null,
+    "scikit-learn": "1.9.1"
+  }
+}

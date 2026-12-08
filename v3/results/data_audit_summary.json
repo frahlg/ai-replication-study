@@ -1,0 +1,153 @@
+{
+  "n_rows_mat": 30623,
+  "n_rows_aligned": 30622,
+  "alignment_shift_rows": 2,
+  "max_abs_diff_y13": 8.881784197001252e-16,
+  "max_abs_diff_y24": 8.881784197001252e-16,
+  "corr_y13": 0.9999999999999999,
+  "corr_y24": 0.9999999999999999,
+  "date_start": "2014-02-01 00:30:00",
+  "date_end": "2014-12-16 23:45:00",
+  "n_days": 319,
+  "n_months": 11,
+  "n_rows_sensor_glitch": 37,
+  "n_rows_t_sea_water_nan": 7092,
+  "sensor_glitches": {
+    "ae1_frp": {
+      "n_negative": 1169,
+      "n_extreme_lt_minus50": 6,
+      "n_nan": 0
+    },
+    "ae1_exh_t": {
+      "n_negative": 24,
+      "n_extreme_lt_minus50": 24,
+      "n_nan": 0
+    },
+    "ae1_exh_atc": {
+      "n_negative": 24,
+      "n_extreme_lt_minus50": 24,
+      "n_nan": 0
+    },
+    "ae1_power_el": {
+      "n_negative": 12327,
+      "n_extreme_lt_minus50": 0,
+      "n_nan": 0
+    },
+    "ae2_rpm": {
+      "n_negative": 2,
+      "n_extreme_lt_minus50": 2,
+      "n_nan": 0
+    },
+    "ae2_frp": {
+      "n_negative": 7,
+      "n_extreme_lt_minus50": 7,
+      "n_nan": 0
+    },
+    "ae2_tfuel": {
+      "n_negative": 2,
+      "n_extreme_lt_minus50": 1,
+      "n_nan": 0
+    },
+    "ae2_power_el": {
+      "n_negative": 16899,
+      "n_extreme_lt_minus50": 0,
+      "n_nan": 0
+    },
+    "ae3_power_el": {
+      "n_negative": 20785,
+      "n_extreme_lt_minus50": 0,
+      "n_nan": 0
+    },
+    "ae4_tfuel": {
+      "n_negative": 125,
+      "n_extreme_lt_minus50": 125,
+      "n_nan": 0
+    },
+    "ae4_power_el": {
+      "n_negative": 18720,
+      "n_extreme_lt_minus50": 0,
+      "n_nan": 0
+    }
+  },
+  "target_stats": {
+    "fo_booster_13": {
+      "mean": 0.49333394322209695,
+      "std": 0.39387545141738567,
+      "min": 0.0,
+      "max": 2.7088002363840737
+    },
+    "fo_booster_24": {
+      "mean": 0.5735215080684457,
+      "std": 0.40977817340508754,
+      "min": 0.0,
+      "max": 2.7699050267537433
+    }
+  },
+  "orig_2018_highlights": {
+    "tpot_best_13": {
+      "test_no": 11,
+      "model": "tpot",
+      "mse": 0.0003853130089322421,
+      "mse_perc": 0.0001422448963776632,
+      "r2_swapped_2018": 0.9974953048535264,
+      "fuel_line": "13"
+    },
+    "tpot_best_24": {
+      "test_no": 29,
+      "model": "tpot",
+      "mse": 0.0002307902220162552,
+      "mse_perc": 8.492784461834591e-05,
+      "r2_swapped_2018": 0.9985940412678476,
+      "fuel_line": "24"
+    },
+    "autosk_best_13": {
+      "test_no": 14,
+      "model": "autosk",
+      "mse": 0.0005190827875375,
+      "mse_perc": 0.0001916283011812,
+      "r2_swapped_2018": 0.9966096220787064,
+      "fuel_line": "13"
+    },
+    "autosk_best_24": {
+      "test_no": 26,
+      "model": "autosk",
+      "mse": 0.0003951406635858,
+      "mse_perc": 0.0001454067013161,
+      "r2_swapped_2018": 0.9975767990187387,
+      "fuel_line": "24"
+    }
+  },
+  "checksums": {
+    "raw_reading.mat": {
+      "url": "https://raw.githubusercontent.com/frahlg/Ecos2015PaperExtension/master/Matlab%20files/BEA2%20-%20Birka%20Energy%20Analysis%20Step%202/raw_reading.mat",
+      "bytes": 12798330,
+      "sha256": "c7243ad61f4d2498b51756a588845c561fc9151485d6509e7ba2b3ab09e2d64f"
+    },
+    "fuel_consumption_daily.mat": {
+      "url": "https://raw.githubusercontent.com/frahlg/Ecos2015PaperExtension/master/Matlab%20files/fuel_consumption_daily.mat",
+      "bytes": 3524,
+      "sha256": "ddb06087383e96fa0284fc40b060de228646fd83fcd0bcca26f1437ff440fe8c"
+    },
+    "data1.xlsx": {
+      "url": "https://raw.githubusercontent.com/frahlg/ML-FO_Flow/master/data1.xlsx",
+      "bytes": 12092533,
+      "sha256": "ee56947657cf96bcffc416d9c3dd05cc93c1ecf83922537ba37fd38f98b3c9e4"
+    },
+    "test_run.xlsx": {
+      "url": "https://raw.githubusercontent.com/frahlg/ML-FO_Flow/master/results/run_180209_2/test_run.xlsx",
+      "bytes": 37290,
+      "sha256": "fe1ecc5be3439d87d398517c0f7c41e2030416a66bfc2501f637c28ff0cbcce0"
+    },
+    "autosk_run.xlsx": {
+      "url": "https://raw.githubusercontent.com/frahlg/ML-FO_Flow/master/results/180211_autosk/autosk_run.xlsx",
+      "bytes": 7149,
+      "sha256": "6902cb1097664f28a83a18bf19752cbfb476d4e146bd3151af2bd5b77aad93c5"
+    },
+    "linear_run.xlsx": {
+      "url": "https://raw.githubusercontent.com/frahlg/ML-FO_Flow/master/results/run_180210/linear_run.xlsx",
+      "bytes": 14214,
+      "sha256": "384ecb69d1e7e286190233c8f7e91dd282729a08111addc2b6f159bf192b3100"
+    }
+  },
+  "parquet_sha256": "d714842fa627dde933e865540b85214c64ce4fc3c772140e948941589cba03e6"
+}

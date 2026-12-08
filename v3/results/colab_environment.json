@@ -1,0 +1,13 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "cuda_available": true,
+  "gpu_name": "Tesla T4",
+  "gpu_vram_gb": 15.64,
+  "torch": "2.14.1+cu130",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10"
+}

@@ -1,0 +1,688 @@
+{
+  "generated_utc": "2026-12-08T14:03:54.343841+00:00",
+  "total_files": 53,
+  "files": [
+    {
+      "path": "v3/data/birka_real_dataset.parquet",
+      "bytes": 13451634,
+      "sha256": "d714842fa627dde933e865540b85214c64ce4fc3c772140e948941589cba03e6",
+      "rows": 30622,
+      "cols": 144
+    },
+    {
+      "path": "v3/data/raw/autosk_run.xlsx",
+      "bytes": 7149,
+      "sha256": "6902cb1097664f28a83a18bf19752cbfb476d4e146bd3151af2bd5b77aad93c5"
+    },
+    {
+      "path": "v3/data/raw/data1.xlsx",
+      "bytes": 12092533,
+      "sha256": "ee56947657cf96bcffc416d9c3dd05cc93c1ecf83922537ba37fd38f98b3c9e4"
+    },
+    {
+      "path": "v3/data/raw/fuel_consumption_daily.mat",
+      "bytes": 3524,
+      "sha256": "ddb06087383e96fa0284fc40b060de228646fd83fcd0bcca26f1437ff440fe8c"
+    },
+    {
+      "path": "v3/data/raw/linear_run.xlsx",
+      "bytes": 14214,
+      "sha256": "384ecb69d1e7e286190233c8f7e91dd282729a08111addc2b6f159bf192b3100"
+    },
+    {
+      "path": "v3/data/raw/raw_reading.mat",
+      "bytes": 12798330,
+      "sha256": "c7243ad61f4d2498b51756a588845c561fc9151485d6509e7ba2b3ab09e2d64f"
+    },
+    {
+      "path": "v3/data/raw/test_run.xlsx",
+      "bytes": 37290,
+      "sha256": "fe1ecc5be3439d87d398517c0f7c41e2030416a66bfc2501f637c28ff0cbcce0"
+    },
+    {
+      "path": "v3/scripts/build_provenance_manifest.py",
+      "bytes": 2479,
+      "sha256": "89922b5d0a60f8afcd0216f05a3a8abe4c8158b504def1affabd1f32e4f758e9"
+    },
+    {
+      "path": "v3/scripts/exp1_audit_claude_v2.py",
+      "bytes": 12809,
+      "sha256": "5f20a71336a6eb70dc6c1ac21c9a8f4d603961fc762c38bdb6c20cc3c97f2bb4"
+    },
+    {
+      "path": "v3/scripts/exp1_part_cd.py",
+      "bytes": 10525,
+      "sha256": "ca6e0f7000ef8fe24e458850a38e2a5669871b4e5ff048aa70fdfaa2bfde9a5f"
+    },
+    {
+      "path": "v3/scripts/exp2_real_data_benchmark.py",
+      "bytes": 16177,
+      "sha256": "05926e2373643f92491b0d0358818a57fa91423f8aa9493c4aa50744ddd38a5a"
+    },
+    {
+      "path": "v3/scripts/exp2c_automl.py",
+      "bytes": 9529,
+      "sha256": "6985978a7bebc1fee2af3e967640d58f923360c682cefebeed99958b8e57ae49"
+    },
+    {
+      "path": "v3/scripts/exp3_temporal_leakage_and_drift.py",
+      "bytes": 15311,
+      "sha256": "fd4cc9ea4ea380495fcbd9ee6dbf8a966c71d89c1c2d322905d8599d6d0feee5"
+    },
+    {
+      "path": "v3/scripts/exp4_physics_disaggregation.py",
+      "bytes": 12813,
+      "sha256": "d2b2c372527098a2e0e3623769dc46952ea723086023d2b68c818bd16d53675e"
+    },
+    {
+      "path": "v3/scripts/exp5a_tabicl_foundation.py",
+      "bytes": 14021,
+      "sha256": "e0cd7d17c30621ce15dd4190979d34403ec7a82b3cb421d532d7309c31d49f80"
+    },
+    {
+      "path": "v3/scripts/exp5b_tsfm_ship_energy.py",
+      "bytes": 11674,
+      "sha256": "6cc59af7e471d5a5d931fa05261e88ab5519fbaa44237033346036e4d2f95564"
+    },
+    {
+      "path": "v3/scripts/exp6_operational_backsim.py",
+      "bytes": 17973,
+      "sha256": "0fe0955a26595c3da99c404d76eeb1adf886676095ca89b21eff11ca1f13aa61"
+    },
+    {
+      "path": "v3/scripts/fetch_and_prepare_data.py",
+      "bytes": 13493,
+      "sha256": "aad2a2b89200020d0b0dfd0ad5e9c516ac6ad81afb9fbf428be3dc9fa0041399"
+    },
+    {
+      "path": "v3/scripts/generate_figures.py",
+      "bytes": 30880,
+      "sha256": "26af5b00a873ea2872d2ad9b14d58d1677487e60c48232a99fec42e30dbece9d"
+    },
+    {
+      "path": "v3/scripts/verify_paper_numbers.py",
+      "bytes": 6475,
+      "sha256": "777c7466605f2e245cf9d25ad74f85f0a220b11c26582e7f52f03e9259ef7c7b"
+    },
+    {
+      "path": "v3/results/colab_environment.json",
+      "bytes": 334,
+      "sha256": "0c40164e512d63fdd2b3fdc47b96d67f7fcf95506debaff82e9c350cb903f358",
+      "keys": [
+        "python",
+        "platform",
+        "cpu_count",
+        "cuda_available",
+        "gpu_name",
+        "gpu_vram_gb",
+        "torch",
+        "sklearn",
+        "lightgbm",
+        "xgboost",
+        "catboost"
+      ]
+    },
+    {
+      "path": "v3/results/colab_fm_environment.json",
+      "bytes": 452,
+      "sha256": "919c6fc5da6126c8771b50b15142298a076b35f4ee2a4457ba134fe15f6238f0",
+      "keys": [
+        "venv_fm",
+        "venv_ag",
+        "venv_tpot"
+      ]
+    },
+    {
+      "path": "v3/results/daily_mass_flow.csv",
+      "bytes": 8656,
+      "sha256": "0fd1f2be5c6287c8a0b984e8ab165ad4de2c55f5a6106205a33763f544be54bc",
+      "rows": 319,
+      "columns": [
+        "col_0",
+        "col_1",
+        "col_2",
+        "col_3"
+      ]
+    },
+    {
+      "path": "v3/results/data_audit_summary.json",
+      "bytes": 4443,
+      "sha256": "436400f01d53c5cef8739b065811f8e909bcef15a9f051aac383457b96b8e1ff",
+      "keys": [
+        "n_rows_mat",
+        "n_rows_aligned",
+        "alignment_shift_rows",
+        "max_abs_diff_y13",
+        "max_abs_diff_y24",
+        "corr_y13",
+        "corr_y24",
+        "date_start",
+        "date_end",
+        "n_days",
+        "n_months",
+        "n_rows_sensor_glitch",
+        "n_rows_t_sea_water_nan",
+        "sensor_glitches",
+        "target_stats",
+        "orig_2018_highlights",
+        "checksums",
+        "parquet_sha256"
+      ]
+    },
+    {
+      "path": "v3/results/exp1_claude_sensitivity.csv",
+      "bytes": 3581,
+      "sha256": "37c677c2da3b4d8c5f1f413fe182e0afa943c4c4e3af148f139d9d8cdc35b627",
+      "rows": 66,
+      "columns": [
+        "parameter",
+        "value",
+        "model",
+        "r2"
+      ]
+    },
+    {
+      "path": "v3/results/exp1_claude_uncertainty_all_seeds.csv",
+      "bytes": 15592,
+      "sha256": "bae77bd4524497db6c694a3f92e18e795eb725b3c7ed88c59949c3b9889e9e9c",
+      "rows": 140,
+      "columns": [
+        "seed",
+        "model",
+        "era",
+        "category",
+        "r2",
+        "mse",
+        "mae",
+        "train_time"
+      ]
+    },
+    {
+      "path": "v3/results/exp1_claude_uncertainty_summary.csv",
+      "bytes": 3961,
+      "sha256": "8438366ecc10c5d591411e0ec32ee49c881b9d0a49a392ea722ca8a76d633d9f",
+      "rows": 14,
+      "columns": [
+        "model",
+        "era",
+        "category",
+        "r2_mean",
+        "r2_std",
+        "r2_ci_lower",
+        "r2_ci_upper",
+        "r2_min",
+        "r2_max",
+        "mse_mean",
+        "mse_std",
+        "mae_mean",
+        "mae_std",
+        "train_time_mean",
+        "train_time_std",
+        "n_seeds"
+      ]
+    },
+    {
+      "path": "v3/results/exp1_counterfactual_dgp.csv",
+      "bytes": 11150,
+      "sha256": "10287012ef2b23d2c6ca1d5475e4ae66e28bcf849036b1e4e4d1d6a7804ccaa7",
+      "rows": 140,
+      "columns": [
+        "dgp",
+        "seed",
+        "model",
+        "mse",
+        "r2"
+      ]
+    },
+    {
+      "path": "v3/results/exp1_phantom_audit.json",
+      "bytes": 17184,
+      "sha256": "4ab3172f6aa95a21e9ce4afe986ba7a2fc901d1d8683466f83ed29679238d170",
+      "keys": [
+        "uncertainty_summary",
+        "sensitivity_ranges",
+        "uncalled_significance_test",
+        "counterfactual_dgp_summary",
+        "elapsed_seconds"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_autogluon_leaderboards.json",
+      "bytes": 15031,
+      "sha256": "f8cc738fc7882cc23e7e799c13ac93cf4812e8d2af85dff16aa69867dd7aa812",
+      "keys": [
+        "line13_F1_rpm_frp_Random_75_25",
+        "line13_F1_rpm_frp_Chrono_80_20",
+        "line13_F2_ecos_3var_Random_75_25",
+        "line13_F2_ecos_3var_Chrono_80_20",
+        "line13_F3_ecos_4var_proxy_Random_75_25",
+        "line13_F3_ecos_4var_proxy_Chrono_80_20",
+        "line24_F1_rpm_frp_Random_75_25",
+        "line24_F1_rpm_frp_Chrono_80_20",
+        "line24_F2_ecos_3var_Random_75_25",
+        "line24_F2_ecos_3var_Chrono_80_20",
+        "line24_F3_ecos_4var_proxy_Random_75_25",
+        "line24_F3_ecos_4var_proxy_Chrono_80_20"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_automl_errors.json",
+      "bytes": 149,
+      "sha256": "8827eb6debeaf4ab0807a80d4cf87dbac0241ddf116000d2104228fc1f58be82",
+      "keys": [
+        "tpot"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_automl_results.csv",
+      "bytes": 1980,
+      "sha256": "e82108bbd3f32b21ec1f2892708c99ed3d017f684899f58356e927fefb657ed6",
+      "rows": 12,
+      "columns": [
+        "tool",
+        "fuel_line",
+        "feature_set",
+        "split_mode",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "train_time",
+        "best_detail"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_clean_physics_check.csv",
+      "bytes": 11291,
+      "sha256": "f05507cdb3cfe15bedd14a58e86bfe6ed6fc064a3885d0fb654ffa8ba46391ae",
+      "rows": 70,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "n_features",
+        "seed",
+        "model",
+        "era",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "r2_swapped",
+        "train_time"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_ecos_14tests.csv",
+      "bytes": 12358,
+      "sha256": "ffdb03840c8def15a330789df4c90f0d560721ecde9bd5e3f41e42a354ffc089",
+      "rows": 84,
+      "columns": [
+        "test_no",
+        "fuel_line",
+        "features",
+        "n_features",
+        "model",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "r2_swapped",
+        "train_time"
+      ]
+    },
+    {
+      "path": "v3/results/exp2_real_benchmark_5seeds.csv",
+      "bytes": 88741,
+      "sha256": "9f7872b507bd301f5d288d5e958d0e267bdd0077365c1ec7943838480eaa3c42",
+      "rows": 540,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "n_features",
+        "seed",
+        "model",
+        "era",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "r2_swapped",
+        "train_time"
+      ]
+    },
+    {
+      "path": "v3/results/exp3_daily_massflow_check.csv",
+      "bytes": 27612,
+      "sha256": "9e44367c39b75f4ba0883fc738a1fdbd914f14d11d212d3c35c72a8fe7842dc4",
+      "rows": 319,
+      "columns": [
+        "date",
+        "vol_13_m3_day",
+        "vol_24_m3_day",
+        "n_samples",
+        "month",
+        "mat_col_0",
+        "mat_col_1",
+        "mat_col_2",
+        "mat_col_3"
+      ]
+    },
+    {
+      "path": "v3/results/exp3_monthly_drift.csv",
+      "bytes": 139674,
+      "sha256": "918f5d635f31f887d91778bd4c5405a99d607703b8c842b722cdab8dee5be69a",
+      "rows": 720,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "model",
+        "eval_type",
+        "month",
+        "n_test",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "bias",
+        "actual_mean",
+        "pred_mean"
+      ]
+    },
+    {
+      "path": "v3/results/exp3_validation_regimes.csv",
+      "bytes": 37862,
+      "sha256": "aa39b56a9b73d031a4dbd2d22c954f9eb037fcb3df8063a35e91eff7097e6af5",
+      "rows": 180,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "model",
+        "regime",
+        "mse_mean",
+        "mse_std",
+        "rmse_mean",
+        "mae_mean",
+        "r2_mean",
+        "r2_std",
+        "random_mse",
+        "mse_inflation_vs_random"
+      ]
+    },
+    {
+      "path": "v3/results/exp4_day_20140406.csv",
+      "bytes": 20750,
+      "sha256": "00e2462e7d719370c258fc648bffeeee2401a39cc70428a2e55e57c88bb27213",
+      "rows": 96,
+      "columns": [
+        "timestamp",
+        "fo_booster_13",
+        "fo_booster_24",
+        "pinam_pred_13",
+        "pinam_pred_24",
+        "pinam_ae1_m3h",
+        "pinam_ae2_m3h",
+        "pinam_ae3_m3h",
+        "pinam_ae4_m3h",
+        "pinam_me1_m3h",
+        "pinam_me2_m3h",
+        "pinam_me3_m3h",
+        "pinam_me4_m3h",
+        "ae1_power_el",
+        "ae2_power_el",
+        "ae3_power_el",
+        "ae4_power_el"
+      ]
+    },
+    {
+      "path": "v3/results/exp4_engine_disaggregation_summary.csv",
+      "bytes": 1219,
+      "sha256": "8eac38622dfd314f1f461874f3739e1705e7096251db4f1224ad0fff394b1a7e",
+      "rows": 8,
+      "columns": [
+        "engine",
+        "fuel_line",
+        "operating_fraction",
+        "mean_flow_when_running_m3h",
+        "std_flow_when_running_m3h",
+        "p95_flow_m3h",
+        "mean_flow_when_off_m3h",
+        "total_volume_10mo_m3",
+        "corr_with_power_el_running",
+        "mean_power_el_kw_running"
+      ]
+    },
+    {
+      "path": "v3/results/exp4_pinam_metrics.csv",
+      "bytes": 2517,
+      "sha256": "8fd241c20b198d0c5d5835498f0c22c82ecaedf6341f69b044ef3770bbbb682c",
+      "rows": 20,
+      "columns": [
+        "fuel_line",
+        "regime",
+        "seed",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "train_time"
+      ]
+    },
+    {
+      "path": "v3/results/exp4_sfoc_curves.csv",
+      "bytes": 6150,
+      "sha256": "ca624f14fe618ccd62c5c2d6b24772e3a97bbb10f980207b6996fe43760b77cf",
+      "rows": 44,
+      "columns": [
+        "engine",
+        "load_bin_kw",
+        "load_mid_kw",
+        "n_samples",
+        "sfoc_mean_gkwh",
+        "sfoc_median_gkwh",
+        "sfoc_std_gkwh",
+        "sfoc_p25_gkwh",
+        "sfoc_p75_gkwh",
+        "flow_mean_m3h"
+      ]
+    },
+    {
+      "path": "v3/results/exp5_oct2014_forensics.json",
+      "bytes": 15734,
+      "sha256": "98799bf56c25703155850ebad2ef48b4826755e0cad0e2d9cec46c630f27dfde",
+      "keys": [
+        "oct_mean",
+        "ref_mean",
+        "oct_by_week",
+        "pure_ae3_monthly",
+        "pure_ae3_oct_daily"
+      ]
+    },
+    {
+      "path": "v3/results/exp5a_fewshot_coldstart.csv",
+      "bytes": 13377,
+      "sha256": "59b61b42603c21ca90539f5e9da64afb682d87eaa1cdfe69571b04db19d5c075",
+      "rows": 100,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "n_train",
+        "model",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "time_s"
+      ]
+    },
+    {
+      "path": "v3/results/exp5a_oct2014_adaptation.csv",
+      "bytes": 3646,
+      "sha256": "7d7a24c5413a1de6bd0ab52c17f4ca26d7ad71a6578c58a5715c942feef45e8a",
+      "rows": 26,
+      "columns": [
+        "feature_set",
+        "adaptation",
+        "model",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "time_s"
+      ]
+    },
+    {
+      "path": "v3/results/exp5a_tabicl_full.csv",
+      "bytes": 3907,
+      "sha256": "1768b265a15fffd4a2fd2141905e1c673dcc9de2f9b6b3fd9afcf13a5d92006e",
+      "rows": 26,
+      "columns": [
+        "fuel_line",
+        "feature_set",
+        "regime",
+        "fold",
+        "model",
+        "mse",
+        "rmse",
+        "mae",
+        "r2",
+        "time_s"
+      ]
+    },
+    {
+      "path": "v3/results/exp5b_tsfm_voyage_metrics.csv",
+      "bytes": 60093,
+      "sha256": "51c837f5df6a27a7321b0597a8fa230d94c3614f27377c4b8fad30434ce6593a",
+      "rows": 300,
+      "columns": [
+        "date",
+        "channel",
+        "model",
+        "rmse",
+        "mae",
+        "r2",
+        "daily_sum_true",
+        "daily_sum_pred",
+        "daily_sum_abs_err",
+        "picp_80",
+        "pi_width_mean",
+        "pinball_mean"
+      ]
+    },
+    {
+      "path": "v3/results/exp5b_voyage_20140406_trace.csv",
+      "bytes": 77258,
+      "sha256": "a4020ed38a301a5a4f47e7924b626a38ee0ab10daac4aba8d58caf72201273cd",
+      "rows": 96,
+      "columns": [
+        "timestamp",
+        "fo_total_true",
+        "fo_total_naive24h",
+        "fo_total_lgb_p50",
+        "fo_total_lgb_p10",
+        "fo_total_lgb_p90",
+        "fo_total_chronos2_univ_p50",
+        "fo_total_chronos2_univ_p10",
+        "fo_total_chronos2_univ_p90",
+        "fo_total_chronos2_cov_p50",
+        "fo_total_chronos2_cov_p10",
+        "fo_total_chronos2_cov_p90",
+        "fo_total_timesfm_p50",
+        "fo_total_timesfm_p10",
+        "fo_total_timesfm_p90",
+        "p_aux_true",
+        "p_aux_naive24h",
+        "p_aux_lgb_p50",
+        "p_aux_lgb_p10",
+        "p_aux_lgb_p90",
+        "p_aux_chronos2_univ_p50",
+        "p_aux_chronos2_univ_p10",
+        "p_aux_chronos2_univ_p90",
+        "p_aux_chronos2_cov_p50",
+        "p_aux_chronos2_cov_p10",
+        "p_aux_chronos2_cov_p90",
+        "p_aux_timesfm_p50",
+        "p_aux_timesfm_p10",
+        "p_aux_timesfm_p90",
+        "ship_speed_true",
+        "ship_speed_naive24h",
+        "ship_speed_lgb_p50",
+        "ship_speed_lgb_p10",
+        "ship_speed_lgb_p90",
+        "ship_speed_chronos2_univ_p50",
+        "ship_speed_chronos2_univ_p10",
+        "ship_speed_chronos2_univ_p90",
+        "ship_speed_chronos2_cov_p50",
+        "ship_speed_chronos2_cov_p10",
+        "ship_speed_chronos2_cov_p90",
+        "ship_speed_timesfm_p50",
+        "ship_speed_timesfm_p10",
+        "ship_speed_timesfm_p90"
+      ]
+    },
+    {
+      "path": "v3/results/exp6_anomaly_monitor.csv",
+      "bytes": 4911131,
+      "sha256": "cbe40d1bfb8aae9eaf3c69cf97bbd2bf7ee2bb00b51df974c17aa6607e1be1f5",
+      "rows": 38208,
+      "columns": [
+        "timestamp",
+        "date",
+        "month",
+        "fuel_line",
+        "actual",
+        "pred",
+        "residual",
+        "z_roll6h",
+        "alarm"
+      ]
+    },
+    {
+      "path": "v3/results/exp6_dispatch_timeseries.csv",
+      "bytes": 12990,
+      "sha256": "59e2ed53ba1939f5bc2c0040c433baf0cbaf7665123f0b8e4520ecbe531f6c4a",
+      "rows": 96,
+      "columns": [
+        "timestamp",
+        "p_aux_kw",
+        "ship_speed_kn",
+        "n_aes_actual",
+        "n_aes_policy_b",
+        "fuel_rate_actual_kgh",
+        "fuel_rate_policy_a_kgh",
+        "fuel_rate_policy_b1_kgh",
+        "fuel_rate_policy_b2_kgh"
+      ]
+    },
+    {
+      "path": "v3/results/exp6_operational_backsim.json",
+      "bytes": 4261,
+      "sha256": "889d18526a260334342551e0685a073fabca57f6f0aea3050b63f45158aaff32",
+      "keys": [
+        "dispatch_optimization",
+        "causal_anomaly_monitor",
+        "day_ahead_bunker_forecasting",
+        "elapsed_seconds"
+      ]
+    },
+    {
+      "path": "v3/results/orig_2018_results.csv",
+      "bytes": 6531,
+      "sha256": "97ce98377e1d2d54a0ae7c2069358a363007858f03e9dc780e48265f1c18138a",
+      "rows": 90,
+      "columns": [
+        "test_no",
+        "model",
+        "mse",
+        "mse_perc",
+        "r2_swapped_2018",
+        "fuel_line"
+      ]
+    },
+    {
+      "path": "v3/notebooks/colab_execution_log.ipynb",
+      "bytes": 316126,
+      "sha256": "f7680b3d32d88b39bc9c693d48fee0256bc2c8d416a10b2fc033ee61bab77f14",
+      "n_cells": 79
+    }
+  ]
+}

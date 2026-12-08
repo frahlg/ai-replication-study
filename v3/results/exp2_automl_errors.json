@@ -1,0 +1,3 @@
+{
+  "tpot": "Command failed (1): /content/venv_tpot/bin/python /tmp/tpot_worker.py /content/v3_data/birka_real_dataset.parquet /content/v3_results"
+}
