@@ -1,0 +1,24 @@
+/* Typografi. EB Garamond är människans röst (samma snitt som avhandlingens omslag). Barlow är mätvärden och maskiner.
+   Alla mått i --u: en hundradel av bildens bredd i 16:9. */
+:root { --u: min(1vw, 1.7778vh); --serif: 'EB Garamond', 'Hoefler Text', Baskerville, 'Iowan Old Style', serif; --sans: 'Barlow', 'DIN Alternate', 'Helvetica Neue', Arial, sans-serif;
+  --paper: #f3ecdf; --warm: #ffd79a; --cold: #bcd3ec; --yellow: #ffe600; --red: #ff8a70; --ink: #1d1b19; }
+@media (max-aspect-ratio: 1/1) { :root { --u: 2vw; } }
+#overlay { position: absolute; inset: 0; overflow: hidden; pointer-events: none; color: var(--paper); font-family: var(--sans); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+.ov { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform, opacity; text-shadow: 0 0 .9em rgba(0,0,0,.45), 0 0 .15em rgba(0,0,0,.35); }
+.ov .w { display: inline-block; will-change: transform, opacity; }
+.wrap { white-space: normal; text-wrap: balance; }
+.title { font: 500 calc(var(--u) * 8.4)/1 var(--serif); letter-spacing: -.015em; }
+.head { font: 500 calc(var(--u) * 4.6)/1.08 var(--serif); letter-spacing: -.008em; }
+.quote { font: 400 calc(var(--u) * 3)/1.25 var(--serif); }
+.sub { font: italic 400 calc(var(--u) * 2.3)/1.25 var(--serif); }
+.num { font: 300 calc(var(--u) * 8)/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.num.m { font-size: calc(var(--u) * 5); }
+.num.s { font-weight: 400; font-size: calc(var(--u) * 2.9); letter-spacing: -.01em; }
+.lab { font: 500 calc(var(--u) * 1.3)/1.3 var(--sans); }
+.cap { font: 400 calc(var(--u) * 1.6)/1.35 var(--sans); }
+.src { font: 400 calc(var(--u) * 1.12)/1.35 var(--sans); opacity: .78; }
+.unit { font-size: .42em; font-weight: 400; letter-spacing: 0; margin-left: .22em; }
+.warm { color: var(--warm); } .cold { color: var(--cold); } .yellow { color: var(--yellow); } .red { color: var(--red); } .dim { opacity: .62; }
+.ink { color: var(--ink); text-shadow: 0 0 .8em rgba(255,255,255,.5); }
+.l { text-align: left; } .c { text-align: center; } .r { text-align: right; }
+@media (max-aspect-ratio: 1/1) { .title { font-size: calc(var(--u) * 7); } .num { font-size: calc(var(--u) * 6.4); } .lab { font-size: calc(var(--u) * 1.75); } .cap { font-size: calc(var(--u) * 1.95); } .src { font-size: calc(var(--u) * 1.55); } .ov { max-width: 92vw; } }

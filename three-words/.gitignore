@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+__pycache__/
+.env
+work/
+app/audio/fx/
+app/audio/amb/
+ut/webb/
+ut/*.html
+ut/*.jpg
+ut/*.mov
+ut/*.mp4

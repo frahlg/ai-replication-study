@@ -1,0 +1,17 @@
+{
+  "name": "three-words",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "description": "A doctoral thesis, one more time: an interactive 3D film",
+  "scripts": {
+    "start": "node tools/start.mjs",
+    "shot": "node tools/shot.mjs",
+    "render": "node tools/render.mjs --lang en --bada --crf 18"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "puppeteer": "24.43.1"
+  }
+}

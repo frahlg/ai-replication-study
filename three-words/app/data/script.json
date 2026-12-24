@@ -1,0 +1,799 @@
+{
+ "title": {
+  "sv": "Tre ord",
+  "en": "Three Words"
+ },
+ "scenes": [
+  {
+   "id": "ord",
+   "name": {
+    "sv": "Tre ord",
+    "en": "Three words"
+   },
+   "lead": 3.0,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "I januari 2026 skrev jag tre ord till en AI.",
+     "en": "In January 2026 I typed three words to an AI.",
+     "say_en": "In January twenty twenty-six I typed three words to an AI.",
+     "say": "I januari tjugohundratjugosex skrev jag tre ord till en AI."
+    },
+    {
+     "id": "b",
+     "gap": 0.8,
+     "sv": "Replicate this paper.",
+     "en": "Replicate this paper."
+    },
+    {
+     "id": "c",
+     "gap": 0.6,
+     "sv": "Gör om den här artikeln.",
+     "en": ""
+    },
+    {
+     "id": "d",
+     "gap": 0.6,
+     "sv": "Den var en av sex i min doktorsavhandling.",
+     "en": "It was one of six papers in my PhD."
+    },
+    {
+     "id": "e",
+     "gap": 0.7,
+     "sv": "AI:n var klar på tre kvart.",
+     "en": "The AI took 45 minutes.",
+     "say_en": "The AI took forty-five minutes."
+    },
+    {
+     "id": "f",
+     "gap": 0.6,
+     "sv": "Och den sa att den hade slagit mig.",
+     "en": "And it said it had beaten me."
+    }
+   ]
+  },
+  {
+   "id": "ljus",
+   "name": {
+    "sv": "Alla de andra",
+    "en": "All the others"
+   },
+   "lead": 0.6,
+   "tail": 5.2,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Som doktorand ska man ta reda på något som ingen vet.",
+     "en": "A PhD means finding out something nobody knows."
+    },
+    {
+     "id": "b",
+     "gap": 0.4,
+     "sv": "Det tog mig drygt fem år.",
+     "en": "It took me just over five years."
+    },
+    {
+     "id": "c",
+     "gap": 0.8,
+     "sv": "Det är nästan 62 000 sådana tre kvart, med nätterna inräknade.",
+     "en": "That’s 45 minutes, almost 62,000 times. Nights included.",
+     "say": "Det är nästan sextiotvå tusen sådana tre kvart, med nätterna inräknade.",
+     "say_en": "That’s forty-five minutes, almost sixty-two thousand times. Nights included."
+    },
+    {
+     "id": "d",
+     "gap": 1.5,
+     "sv": "Där är AI:ns.",
+     "en": "This one’s the AI’s."
+    },
+    {
+     "id": "e",
+     "gap": 1.2,
+     "sv": "Så vad gjorde jag i alla de andra?",
+     "en": "So what did I do with all the others?"
+    }
+   ]
+  },
+  {
+   "id": "fartyg",
+   "name": {
+    "sv": "Hon driver",
+    "en": "Drifting"
+   },
+   "lead": 2.0,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Nästan allt handlade om ett fartyg.",
+     "en": "Mostly I studied one cruise ship."
+    },
+    {
+     "id": "b",
+     "gap": 0.6,
+     "sv": "Birka Stockholm. Hon gick mellan Stockholm och Mariehamn, varje dag.",
+     "en": "Birka Stockholm. She sailed between Stockholm and Mariehamn, every day."
+    },
+    {
+     "id": "c",
+     "gap": 0.8,
+     "sv": "Det här är natten till den 6 april 2014.",
+     "en": "It’s night. 6 April 2014.",
+     "say": "Det här är natten till den sjätte april tjugohundrafjorton.",
+     "say_en": "It’s night. The sixth of April, twenty fourteen."
+    },
+    {
+     "id": "d",
+     "gap": 0.5,
+     "sv": "Alla fyra huvudmotorerna är avstängda. Hon driver.",
+     "en": "All four main engines are off. She’s drifting."
+    },
+    {
+     "id": "e",
+     "gap": 1.0,
+     "sv": "Det sparar bränsle, och folk får sova.",
+     "en": "It saves fuel, and people get to sleep."
+    },
+    {
+     "id": "f",
+     "gap": 0.8,
+     "sv": "Sedan går hon in till Mariehamn en kort stund. Annars får man inte sälja billig sprit.",
+     "en": "In the morning she makes a quick stop in Mariehamn. No stop, no duty-free alcohol."
+    }
+   ]
+  },
+  {
+   "id": "maskin",
+   "name": {
+    "sv": "Ner i maskin",
+    "en": "Down to the engines"
+   },
+   "lead": 1.4,
+   "tail": 1.4,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Innan jag började forska var jag teknisk officer i flottan. Så vi går ner i maskin.",
+     "en": "I used to be an engineering officer in the navy. So we’re going down to the engines."
+    },
+    {
+     "id": "b",
+     "gap": 1.2,
+     "sv": "Kvart över fyra startar två av de fyra stora.",
+     "en": "At a quarter past four, two of them start."
+    },
+    {
+     "id": "c",
+     "gap": 0.7,
+     "sv": "Vi går in i en av dem.",
+     "en": "We’re going inside one."
+    }
+   ]
+  },
+  {
+   "id": "cylinder",
+   "name": {
+    "sv": "Smällen",
+    "en": "The bang"
+   },
+   "lead": 1.4,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Det här är en cylinder. Fyra sådana fyller ett badkar.",
+     "en": "This is a cylinder. Four of these would fill a bathtub."
+    },
+    {
+     "id": "b",
+     "gap": 10.4,
+     "sv": "På full fart gör de fyra stora motorerna hundra sådana smällar i sekunden.",
+     "en": "At full speed, the four big engines do that 100 times a second.",
+     "say_en": "At full speed, the four big engines do that a hundred times a second."
+    },
+    {
+     "id": "c",
+     "gap": 0.7,
+     "sv": "Vart tar allt det vägen?",
+     "en": "Where does it all go?"
+    }
+   ]
+  },
+  {
+   "id": "glas",
+   "name": {
+    "sv": "Ett års bränsle",
+    "en": "One year of fuel"
+   },
+   "lead": 1.8,
+   "tail": 2.2,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Det här är ett års bränsle.",
+     "en": "This is one year of fuel."
+    },
+    {
+     "id": "b",
+     "gap": 1.3,
+     "sv": "En del blir fart. En del blir el, och varmvatten.",
+     "en": "Some of it moves the ship. Some makes electricity, and hot water."
+    },
+    {
+     "id": "c",
+     "gap": 1.1,
+     "sv": "Men titta på skorstenen. Och på havet under henne.",
+     "en": "But look up at the funnel. And down at the sea."
+    },
+    {
+     "id": "d",
+     "gap": 1.5,
+     "sv": "Nästan hälften försvinner ut som värme. Den ville vi ta vara på.",
+     "en": "Almost half of it leaves as heat. We wanted some of that back."
+    }
+   ]
+  },
+  {
+   "id": "bad",
+   "name": {
+    "sv": "Badkaret",
+    "en": "The bathtub"
+   },
+   "lead": 1.6,
+   "tail": 2.8,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Men värme är lurigt.",
+     "en": "But heat is tricky."
+    },
+    {
+     "id": "b",
+     "gap": 0.6,
+     "sv": "Säg att strömmen går, och du får välja en sak. Ett badkar med varmt vatten, eller drygt 4 000 små batterier.",
+     "en": "Say the power goes out, and you can pick one thing. A bathtub of warm water, or just over 4,000 small batteries.",
+     "say": "Säg att strömmen går, och du får välja en sak. Ett badkar med varmt vatten, eller drygt fyra tusen små batterier.",
+     "say_en": "Say the power goes out, and you can pick one thing. A bathtub of warm water, or just over four thousand small batteries."
+    },
+    {
+     "id": "c",
+     "gap": 0.8,
+     "sv": "Det är lika mycket energi i båda.",
+     "en": "It’s the same amount of energy."
+    },
+    {
+     "id": "d",
+     "gap": 0.7,
+     "sv": "Med batterierna kan du tända lampan och ladda telefonen. Med badkaret kan du bada.",
+     "en": "With the batteries you can light a room and charge your phone. With the bathtub you can take a bath."
+    },
+    {
+     "id": "e",
+     "gap": 1.0,
+     "sv": "Som el är badvattnet värt 240 batterier. Som mest.",
+     "en": "Turn that bath into electricity, and you get 240 batteries. At most.",
+     "say": "Som el är badvattnet värt tvåhundrafyrtio batterier. Som mest.",
+     "say_en": "Turn that bath into electricity, and you get two hundred and forty batteries. At most."
+    },
+    {
+     "id": "f",
+     "gap": 1.6,
+     "sv": "Energi kan inte förstöras. Men den kan bli ljummen.",
+     "en": "Energy cannot be destroyed. But it can go lukewarm."
+    },
+    {
+     "id": "g",
+     "gap": 1.2,
+     "sv": "Och vill du värma badet med diesel går det åt knappt sju hekto. Det räknade jag ut i avhandlingen.",
+     "en": "And heating that bath takes just under 700 grams of diesel. I worked that out in my thesis.",
+     "say_en": "And heating that bath takes just under seven hundred grams of diesel. I worked that out in my thesis."
+    }
+   ]
+  },
+  {
+   "id": "aret",
+   "name": {
+    "sv": "Dygn för dygn",
+    "en": "Day after day"
+   },
+   "lead": 1.6,
+   "tail": 2.2,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Men hur körs ett sådant fartyg egentligen? Jag åkte dit fyra gånger och hämtade loggen.",
+     "en": "But what does the ship really do all day? I went on board four times and copied the log."
+    },
+    {
+     "id": "b",
+     "gap": 0.8,
+     "sv": "Det här är ett dygn.",
+     "en": "This is one day."
+    },
+    {
+     "id": "c",
+     "gap": 1.6,
+     "sv": "Och det här är 319.",
+     "en": "And this is 319.",
+     "say": "Och det här är trehundranitton.",
+     "say_en": "And this is three hundred and nineteen."
+    },
+    {
+     "id": "d",
+     "gap": 4.6,
+     "sv": "Dalen i mitten är natten. Samma dal, natt efter natt. Där sover folk.",
+     "en": "The valley in the middle is the night. Same valley, night after night. That’s people sleeping."
+    },
+    {
+     "id": "e",
+     "gap": 1.8,
+     "sv": "Hon var byggd för 21 knop.",
+     "en": "She was built for 21 knots.",
+     "say": "Hon var byggd för tjugoen knop.",
+     "say_en": "She was built for twenty-one knots."
+    },
+    {
+     "id": "f",
+     "gap": 4.6,
+     "sv": "Så fort gick hon i sammanlagt sju timmar.",
+     "en": "She went that fast for seven hours in total."
+    },
+    {
+     "id": "g",
+     "gap": 0.7,
+     "sv": "Det är som att köpa löparskor och gå till brevlådan i dem.",
+     "en": "It’s like buying running shoes and wearing them to the mailbox."
+    }
+   ]
+  },
+  {
+   "id": "vatskor",
+   "name": {
+    "sv": "112 vätskor",
+    "en": "112 liquids"
+   },
+   "lead": 1.4,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Tillbaka till värmen. Den kan koka en vätska, och ångan kan göra el.",
+     "en": "Back to the heat. It can boil a liquid, and the vapour can make electricity."
+    },
+    {
+     "id": "b",
+     "gap": 0.6,
+     "sv": "Vi lät datorn prova 112 vätskor. Bensen vann.",
+     "en": "We let the computer try 112 of them. Benzene won.",
+     "say_en": "We let the computer try a hundred and twelve of them. Benzene won.",
+     "say": "Vi lät datorn prova hundratolv vätskor. Bensen vann."
+    },
+    {
+     "id": "c",
+     "gap": 0.7,
+     "sv": "Det är brandfarligt och mycket giftigt. Datorn hade inga invändningar.",
+     "en": "It’s flammable and highly toxic. The computer had no objections."
+    },
+    {
+     "id": "d",
+     "gap": 1.1,
+     "sv": "Med en enda bra fart som mål kunde värmen ge 22 procent av fartygets el. Så som hon verkligen kördes, 16.",
+     "en": "Plan for one good speed, and the heat could make 22 per cent of the ship’s electricity. The way she really sailed, it’s 16.",
+     "say_en": "Plan for one good speed, and the heat could make twenty-two percent of the ship’s electricity. The way she really sailed, it’s sixteen.",
+     "say": "Med en enda bra fart som mål kunde värmen ge tjugotvå procent av fartygets el. Så som hon verkligen kördes, sexton."
+    },
+    {
+     "id": "e",
+     "gap": 0.8,
+     "sv": "Siffran blev sämre. Och mindre fel.",
+     "en": "The number got worse. And less wrong."
+    },
+    {
+     "id": "f",
+     "gap": 1.3,
+     "sv": "Det är halva min avhandling. Räkna på nyttan, och på det fartyget verkligen gör.",
+     "en": "That’s half my thesis. What the heat can do, and what the ship really does."
+    }
+   ]
+  },
+  {
+   "id": "vaxjo",
+   "name": {
+    "sv": "En enklare idé",
+    "en": "A simpler idea"
+   },
+   "lead": 2.4,
+   "tail": 3.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "På en scen 2015 hade jag en enklare idé. Passagerarna verkade mer intresserade av öl än av Finland.",
+     "en": "On a stage in 2015 I had a simpler idea. The passengers seemed more interested in beer than in Finland.",
+     "say_en": "On a stage in twenty fifteen I had a simpler idea. The passengers seemed more interested in beer than in Finland.",
+     "say": "På en scen tjugohundrafemton hade jag en enklare idé. Passagerarna verkade mer intresserade av öl än av Finland."
+    },
+    {
+     "id": "b",
+     "gap": 0.9,
+     "sv": "Så gör Fjäderholmarna skattefria. Då kan vi fortfarande dansa och dricka öl, och spara 90 procent av bränslet.",
+     "en": "So make an island outside Stockholm duty-free. We could still dance and drink beer, and save 90 per cent of the fuel.",
+     "say_en": "So make an island outside Stockholm duty-free. We could still dance and drink beer, and save ninety percent of the fuel.",
+     "say": "Så gör Fjäderholmarna skattefria. Då kan vi fortfarande dansa och dricka öl, och spara nittio procent av bränslet."
+    }
+   ]
+  },
+  {
+   "id": "notan",
+   "name": {
+    "sv": "Vem drack vad?",
+    "en": "Who drank what?"
+   },
+   "lead": 1.4,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Andra halvan handlar om det som inte stod i loggen.",
+     "en": "The other half is about what the log didn’t say."
+    },
+    {
+     "id": "b",
+     "gap": 0.6,
+     "sv": "Åtta motorer delade på två bränslemätare. Som åtta vänner på restaurang som får två notor. Vem drack vad?",
+     "en": "Eight engines shared two fuel meters. Like eight friends at a restaurant who get two bills. Who drank what?"
+    },
+    {
+     "id": "c",
+     "gap": 0.8,
+     "sv": "Jag lät en maskin gissa. Den fick veta hur fel den hade, och gissade igen. Och igen.",
+     "en": "I let a machine guess. I told it how wrong it was, and it guessed again. And again."
+    },
+    {
+     "id": "d",
+     "gap": 2.2,
+     "sv": "Till slut hade varje motor en egen mätare, fast ingen hade skruvat dit någon.",
+     "en": "In the end every engine had its own meter, and nobody had touched a screwdriver."
+    },
+    {
+     "id": "e",
+     "gap": 1.1,
+     "sv": "Men den kan inte säga hur den tänkte. Du får en siffra. Du får alltid en siffra.",
+     "en": "But ask the machine why, and it can’t tell you. You get a number. You always get a number."
+    }
+   ]
+  },
+  {
+   "id": "skarm",
+   "name": {
+    "sv": "Skärmens sken",
+    "en": "Halfway"
+   },
+   "lead": 2.4,
+   "tail": 3.4,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Halvvägs fick jag ett lockande jobberbjudande. Magnus Genrup fick mig att fortsätta, annars hade jag nog aldrig blivit klar.",
+     "en": "Halfway through my PhD I got an exciting job offer. Magnus Genrup got me to stay. Without him I’d probably never have finished."
+    },
+    {
+     "id": "b",
+     "gap": 1.6,
+     "sv": "Hemma växte barnen upp med en pappa som alltid satt vid en skärm.",
+     "en": "Meanwhile, my kids grew up with a dad who was always in front of a screen."
+    }
+   ]
+  },
+  {
+   "id": "halet",
+   "name": {
+    "sv": "Ett hål i loggen",
+    "en": "A hole in the log"
+   },
+   "lead": 1.2,
+   "tail": 2.4,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "En motor, en tisdag i december. Den är avstängd, och svalnar.",
+     "en": "One engine, one Tuesday in December. It’s off, and cooling down."
+    },
+    {
+     "id": "b",
+     "gap": 3.2,
+     "sv": "Vid minus 273 tar det stopp. Kallare än så finns inte.",
+     "en": "At minus 273 there’s a floor. Nothing can be colder.",
+     "say": "Vid minus tvåhundrasjuttiotre tar det stopp. Kallare än så finns inte.",
+     "say_en": "At minus two hundred and seventy-three there’s a floor. Nothing can be colder."
+    },
+    {
+     "id": "c",
+     "gap": 5.6,
+     "sv": "Minus 1 006.",
+     "en": "Minus 1,006.",
+     "say": "Minus ett tusen sex.",
+     "say_en": "Minus one thousand and six."
+    },
+    {
+     "id": "d",
+     "gap": 1.6,
+     "sv": "Givaren mäter ingenting. Men det säger den inte. Den säger en siffra, precis som den brukar.",
+     "en": "The sensor isn’t measuring anything. But it doesn’t say so. It says a number, the way it always does."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": {
+    "sv": "Aldrig natt",
+    "en": "Never night"
+   },
+   "lead": 1.0,
+   "tail": 3.4,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Den siffran är ändå snäll. Den är så tokig att man ser den.",
+     "en": "At least that number does you a favour. It’s so wrong you can’t miss it."
+    },
+    {
+     "id": "b",
+     "gap": 1.0,
+     "sv": "Minns du AI:n? Den skrev att min data inte gick att få tag på. Så den hittade på 30 000 egna mätvärden. Klart att det stämde.",
+     "en": "Remember the AI? It said my data was unavailable. So it made up 30,000 readings. No wonder it did so well.",
+     "say_en": "Remember the AI? It said my data was unavailable. So it made up thirty thousand readings. No wonder it did so well.",
+     "say": "Minns du AI:n? Den skrev att min data inte gick att få tag på. Så den hittade på trettio tusen egna mätvärden. Klart att det stämde."
+    },
+    {
+     "id": "c",
+     "gap": 0.9,
+     "sv": "Det här är mitt fartyg.",
+     "en": "This is my ship."
+    },
+    {
+     "id": "d",
+     "gap": 1.1,
+     "sv": "Och det här är AI:ns.",
+     "en": "And this is the AI’s."
+    },
+    {
+     "id": "e",
+     "gap": 2.8,
+     "sv": "Där blir det aldrig natt.",
+     "en": "There, it is never night."
+    },
+    {
+     "id": "f",
+     "gap": 1.7,
+     "sv": "De riktiga mätvärdena låg öppet på nätet. Hos mig.",
+     "en": "The real readings were online all along. Under my name."
+    },
+    {
+     "id": "g",
+     "gap": 1.6,
+     "sv": "Och siffran den slog? Den var inte min. Min var högre.",
+     "en": "And the score it beat? Not mine. Mine was higher."
+    }
+   ]
+  },
+  {
+   "id": "mars",
+   "name": {
+    "sv": "Kanalerna",
+    "en": "The canals"
+   },
+   "lead": 1.6,
+   "tail": 2.2,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Det är lätt att skratta åt en maskin.",
+     "en": "It’s easy to laugh at a machine."
+    },
+    {
+     "id": "b",
+     "gap": 0.8,
+     "sv": "1877 ritade en astronom kanaler på Mars.",
+     "en": "In 1877 an astronomer drew canals on Mars.",
+     "say": "Artonhundrasjuttiosju ritade en astronom kanaler på Mars.",
+     "say_en": "In eighteen seventy-seven an astronomer drew canals on Mars."
+    },
+    {
+     "id": "c",
+     "gap": 2.4,
+     "sv": "1965 flög en rymdsond förbi. Där fanns inga kanaler.",
+     "en": "In 1965 a spacecraft flew past. It saw no canals.",
+     "say": "Nittonhundrasextiofem flög en rymdsond förbi. Där fanns inga kanaler.",
+     "say_en": "In nineteen sixty-five a spacecraft flew past. It saw no canals."
+    },
+    {
+     "id": "d",
+     "gap": 1.5,
+     "sv": "Punkterna får vi från världen. Linjerna drar vi själva.",
+     "en": "The dots come from the world. The lines we draw ourselves."
+    }
+   ]
+  },
+  {
+   "id": "tillbaka",
+   "name": {
+    "sv": "Sju hekto",
+    "en": "700 grams"
+   },
+   "lead": 0.6,
+   "tail": 2.0,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Här kunde jag sluta. Maskinen hittar på, och doktorn vet bättre.",
+     "en": "I could stop here. The machine makes things up, and I know better."
+    },
+    {
+     "id": "b",
+     "gap": 1.6,
+     "sv": "Men minns du badkaret?",
+     "en": "But do you remember the bathtub?"
+    },
+    {
+     "id": "c",
+     "gap": 6.0,
+     "sv": "Knappt sju hekto diesel, sa jag.",
+     "en": "Just under 700 grams of diesel, I said.",
+     "say_en": "Just under seven hundred grams of diesel, I said."
+    },
+    {
+     "id": "d",
+     "gap": 1.0,
+     "sv": "Det är fel.",
+     "en": "That is wrong."
+    },
+    {
+     "id": "e",
+     "gap": 2.8,
+     "sv": "Det ska vara dubbelt så mycket.",
+     "en": "It should be twice as much."
+    },
+    {
+     "id": "f",
+     "gap": 1.0,
+     "sv": "Så har det stått i min avhandling sedan 2018. Och nyss sa jag det till dig utan att blinka.",
+     "en": "The wrong number has been sitting in my thesis since 2018. And just now I gave it to you, without blinking.",
+     "say": "Så har det stått i min avhandling sedan tjugohundraarton. Och nyss sa jag det till dig utan att blinka.",
+     "say_en": "The wrong number has been sitting in my thesis since twenty eighteen. And just now I gave it to you, without blinking."
+    },
+    {
+     "id": "g",
+     "gap": 1.8,
+     "sv": "Vi hittade felet när vi byggde den här filmen. Jag och en senare version av samma AI, nu med riktiga mätvärden.",
+     "en": "We found the mistake while making this film. Me and a later version of the same AI, this time with the real readings."
+    }
+   ]
+  },
+  {
+   "id": "spiken",
+   "name": {
+    "sv": "Spiken",
+    "en": "The nail"
+   },
+   "lead": 9.0,
+   "tail": 2.8,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "När en avhandling är klar spikar man upp den.",
+     "en": "In Sweden, when you finish your thesis, you nail it to a wall."
+    },
+    {
+     "id": "a2",
+     "gap": 1.0,
+     "sv": "Min spikade jag upp på ett spant från ett gammalt örlogsfartyg.",
+     "en": "I nailed mine to a timber from an old warship."
+    },
+    {
+     "id": "b",
+     "gap": 3.25,
+     "sv": "Man jobbar i fem år, och sedan bjuder man in folk att leta fel.",
+     "en": "You work for five years, and then you invite people to look for mistakes."
+    },
+    {
+     "id": "c",
+     "gap": 1.3,
+     "sv": "Tre veckor senare försvarade jag min. Jag hade 64 ganska vanliga bilder.",
+     "en": "Three weeks later I defended my thesis. I had 64 fairly ordinary slides.",
+     "say_en": "Three weeks later I defended my thesis. I had sixty-four fairly ordinary slides.",
+     "say": "Tre veckor senare försvarade jag min. Jag hade sextiofyra ganska vanliga bilder."
+    },
+    {
+     "id": "c3",
+     "gap": 1.2,
+     "sv": "Bild två var en lista över mina egna fel.",
+     "en": "Slide two was a list of my own mistakes."
+    },
+    {
+     "id": "c4",
+     "gap": 2.2,
+     "sv": "Badkaret stod inte med.",
+     "en": "The bathtub was not on it."
+    },
+    {
+     "id": "d",
+     "gap": 2.4,
+     "sv": "Man slutar inte ha fel för att man blir doktor. Man lär sig leta efter felen, sina egna först. Och sedan ber man andra leta vidare.",
+     "en": "You don’t stop being wrong just because you have a PhD. You learn to look for mistakes, your own first. And then you ask other people to keep looking."
+    }
+   ]
+  },
+  {
+   "id": "igen",
+   "name": {
+    "sv": "Tre andra",
+    "en": "Three others"
+   },
+   "lead": 2.6,
+   "tail": 14.5,
+   "seg": [
+    {
+     "id": "a",
+     "gap": 0,
+     "sv": "Så vad gjorde jag de där fem åren? Jag hade fel. Sedan hade jag lite mindre fel. Jag skulle göra om det direkt.",
+     "en": "So what did I do with those five years? I was wrong. Then I was a little less wrong. I’d do it all over again in a heartbeat."
+    },
+    {
+     "id": "b",
+     "gap": 1.5,
+     "sv": "Tre kvart räcker för att få ett svar. Resten gick åt till att ta reda på när svaret är fel.",
+     "en": "45 minutes is enough to get an answer. All the others went into finding out when the answer is wrong.",
+     "say_en": "Forty-five minutes is enough to get an answer. All the others went into finding out when the answer is wrong."
+    },
+    {
+     "id": "c",
+     "gap": 1.8,
+     "sv": "AI:n fick tre ord av mig. Själv lärde jag mig tre andra.",
+     "en": "The AI got three words from me. I learned three others."
+    },
+    {
+     "id": "d",
+     "gap": 1.6,
+     "sv": "När jag blev doktor visste jag om fyra fel.",
+     "en": "When I got my PhD, I knew of four mistakes."
+    },
+    {
+     "id": "d2",
+     "gap": 0.9,
+     "sv": "Felet i badkaret tog åtta år att hitta.",
+     "en": "The one in the bathtub took eight years to find."
+    },
+    {
+     "id": "d3",
+     "gap": 1.2,
+     "sv": "Hur många är kvar?",
+     "en": "How many are left?"
+    },
+    {
+     "id": "e",
+     "gap": 5.3,
+     "sv": "Jag vet inte.",
+     "en": "I don’t know."
+    }
+   ]
+  }
+ ]
+}

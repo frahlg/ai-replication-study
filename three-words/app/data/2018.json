@@ -1,0 +1,113 @@
+{
+ "antal": 64,
+ "par": {
+  "ord": {
+   "nr": 27,
+   "en": "The paper is the first one in the box.",
+   "sv": "Artikeln står först i rutan.",
+   "sek": 14.3
+  },
+  "ljus": {
+   "nr": 5,
+   "en": "Five years in three boxes.",
+   "sv": "Fem år i tre rutor.",
+   "sek": 12.3
+  },
+  "fartyg": {
+   "nr": 6,
+   "en": "The same ship. Eight bars.",
+   "sv": "Samma fartyg. Åtta barer.",
+   "sek": 16.5
+  },
+  "maskin": {
+   "nr": 32,
+   "en": "Eight engines, not a sound.",
+   "sv": "Åtta motorer, alldeles tysta.",
+   "sek": 12.3
+  },
+  "cylinder": {
+   "nr": 0,
+   "en": "None of the slides went bang.",
+   "sv": "Ingen av bilderna small.",
+   "sek": 13.7
+  },
+  "glas": {
+   "nr": 10,
+   "en": "An earlier count. Baldi, Ahlgren and others, 2015.",
+   "sv": "En äldre räkning. Baldi, Ahlgren m.fl., 2015.",
+   "sek": 14.5
+  },
+  "bad": {
+   "nr": 8,
+   "en": "The same law, in bold.",
+   "sv": "Samma naturlag, i fetstil.",
+   "sek": 33.4
+  },
+  "aret": {
+   "nr": 7,
+   "en": "The valley was already there.",
+   "sv": "Dalen fanns där redan.",
+   "sek": 19.2
+  },
+  "vatskor": {
+   "nr": 13,
+   "en": "The idea: a box in the funnel.",
+   "sv": "Idén: en låda i skorstenen.",
+   "sek": 5.6
+  },
+  "vaxjo": {
+   "nr": 0,
+   "en": "I left this out in 2018.",
+   "sv": "Den här tog jag inte med 2018.",
+   "sek": 14.5
+  },
+  "notan": {
+   "nr": 50,
+   "en": "The same day. The same meter.",
+   "sv": "Samma dygn. Samma mätare.",
+   "sek": 21.6
+  },
+  "skarm": {
+   "nr": 47,
+   "en": "On the screen, March 2018.",
+   "sv": "På skärmen, mars 2018.",
+   "sek": 17
+  },
+  "halet": {
+   "nr": 0,
+   "en": "There was no slide about this.",
+   "sv": "Det fanns ingen bild om det här.",
+   "sek": 25
+  },
+  "ai": {
+   "nr": 0,
+   "en": "This had not happened yet.",
+   "sv": "Det här hade inte hänt än.",
+   "sek": 26
+  },
+  "mars": {
+   "nr": 0,
+   "en": "64 slides, none about Mars.",
+   "sv": "64 bilder, ingen om Mars.",
+   "sek": 12.5
+  },
+  "tillbaka": {
+   "nr": 0,
+   "en": "I did not know this yet.",
+   "sv": "Det här visste jag inte än.",
+   "sek": 28
+  },
+  "spiken": {
+   "nr": 2,
+   "en": "The four I knew of.",
+   "sv": "De fyra jag visste om.",
+   "sek": 24.8
+  },
+  "igen": {
+   "nr": 22,
+   "en": "Three points then. Three words now.",
+   "sv": "Tre punkter då. Tre ord nu.",
+   "sek": 44
+  }
+ }
+}

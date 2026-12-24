@@ -1,0 +1,123 @@
+{
+ "_tag": "calm, dry, unhurried, close to the microphone",
+ "ord": {
+  "tag": "calm, dry, matter-of-fact, close to the microphone",
+  "seed_sv": 7
+ },
+ "ljus": {
+  "tag": "calm, thoughtful, unhurried",
+  "seed_sv": 11
+ },
+ "fartyg": {
+  "tag": "quiet, night-time, unhurried",
+  "seg": {
+   "f": "dry humour"
+  },
+  "seed_sv": 11
+ },
+ "maskin": {
+  "tag": "calm, matter-of-fact",
+  "seed_sv": 23
+ },
+ "cylinder": {
+  "tag": "quiet, close to the microphone",
+  "seg": {
+   "b": "matter-of-fact"
+  },
+  "seed_sv": 23
+ },
+ "glas": {
+  "tag": "calm, unhurried, a little wonder",
+  "seed_sv": 7
+ },
+ "bad": {
+  "tag": "friendly, dry, explaining to a friend",
+  "seg": {
+   "f": "quieter",
+   "g": "casual, confident"
+  },
+  "seed_sv": 11
+ },
+ "aret": {
+  "tag": "curious, calm, unhurried",
+  "seg": {
+   "g": "dry humour"
+  },
+  "seed_sv": 11,
+  "seed_en": 23
+ },
+ "vatskor": {
+  "tag": "matter-of-fact, dry",
+  "seg": {
+   "c": "deadpan",
+   "f": "sincere"
+  },
+  "seed_sv": 7
+ },
+ "notan": {
+  "tag": "friendly, dry, explaining to a friend",
+  "seg": {
+   "e": "quieter"
+  },
+  "seed_sv": 11
+ },
+ "skarm": {
+  "tag": "quiet, personal, unhurried",
+  "seed_sv": 11
+ },
+ "halet": {
+  "tag": "quiet, close to the microphone, unhurried",
+  "seg": {
+   "c": "flat, plain"
+  },
+  "seed_sv": 23
+ },
+ "ai": {
+  "tag": "calm, dry",
+  "seg": {
+   "e": "quiet",
+   "g": "quiet, quietly pleased"
+  },
+  "seed_sv": 7
+ },
+ "mars": {
+  "tag": "calm, dry, unhurried",
+  "seed_sv": 11
+ },
+ "tillbaka": {
+  "tag": "calm, honest, close to the microphone",
+  "seg": {
+   "d": "quiet, plain"
+  },
+  "seed_sv": 7
+ },
+ "spiken": {
+  "tag": "calm, warm, unhurried",
+  "seg": {
+   "c": "dry humour",
+   "c3": "plain, a little amused",
+   "c4": "quieter, plain",
+   "d": "sincere, unhurried"
+  }
+ },
+ "igen": {
+  "tag": "calm, warm, sincere, unhurried",
+  "seg": {
+   "d2": "plain",
+   "d3": "light, open",
+   "e": "very quiet, slow, honest, at peace"
+  }
+ },
+ "vaxjo": {
+  "tag": "amused, relaxed, telling a true story to friends",
+  "seg": {
+   "b": "dry, enjoying the idea"
+  }
+ },
+ "igen_e": {
+  "tag": "speaking very slowly and quietly, honest, at peace, long pauses"
+ },
+ "igen_e2": {
+  "tag": "thoughtful pause, then slowly, softly, honest"
+ }
+}

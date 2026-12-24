@@ -14,6 +14,7 @@
 - **v3.0 Blog & LinkedIn (EN/SV):** [`blog/v3-meta-study-blog-post.md`](blog/v3-meta-study-blog-post.md) · [`blog/v3-linkedin-post.md`](blog/v3-linkedin-post.md)
 - **v3.0 Code, Data, Checksums & Colab Logs:** [`v3/scripts/`](v3/scripts/) · [`v3/results/provenance_manifest.json`](v3/results/provenance_manifest.json) · [`v3/notebooks/colab_execution_log.ipynb`](v3/notebooks/colab_execution_log.ipynb) · [`v3/figures/`](v3/figures/)
 - **v3.0 Automated Number Verification:** `uv run --with pandas python v3/scripts/verify_paper_numbers.py`
+- **Three Words:** [`three-words/`](three-words/) tells the thesis behind the paper as a ten-minute 3D film that also runs live in the browser
 
 ---
 
@@ -195,6 +196,8 @@ AI replication checks.
 ## License
 
 MIT License — See [LICENSE](LICENSE) for details.
+
+The folder `three-words/` has its own terms: see [`three-words/LICENSE.md`](three-words/LICENSE.md).
 
 ---
 

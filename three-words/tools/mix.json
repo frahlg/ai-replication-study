@@ -1,0 +1,12 @@
+{
+ "duckMusic": 7,
+ "duckFx": 5,
+ "lufs": -16,
+ "mp3": "192k",
+ "piano": {
+  "piano_g": 533.8,
+  "piano_d": 290.6
+ },
+ "overMusic": 11,
+ "overFx": 9
+}

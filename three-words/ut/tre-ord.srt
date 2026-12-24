@@ -1,0 +1,627 @@
+1
+00:00:03,040 --> 00:00:07,990
+I januari 2026 skrev
+jag tre ord till en AI.
+
+2
+00:00:08,280 --> 00:00:10,110
+Replicate this paper.
+
+3
+00:00:10,180 --> 00:00:12,050
+Gör om den här artikeln.
+
+4
+00:00:12,120 --> 00:00:15,090
+Den var en av sex i min doktorsavhandling.
+
+5
+00:00:15,480 --> 00:00:17,610
+AI:n var klar på tre kvart.
+
+6
+00:00:18,360 --> 00:00:20,870
+Och den sa att den hade slagit mig.
+
+7
+00:00:22,800 --> 00:00:26,890
+Som doktorand ska man ta
+reda på något som ingen vet.
+
+8
+00:00:27,020 --> 00:00:29,330
+Det tog mig drygt fem år.
+
+9
+00:00:29,640 --> 00:00:35,230
+Det är nästan 62 000 sådana tre
+kvart, med nätterna inräknade.
+
+10
+00:00:36,140 --> 00:00:37,960
+Där är AI:ns.
+
+11
+00:00:38,740 --> 00:00:41,390
+Så vad gjorde jag i alla de andra?
+
+12
+00:00:48,060 --> 00:00:51,010
+Nästan allt handlade om ett fartyg.
+
+13
+00:00:51,140 --> 00:00:52,730
+Birka Stockholm.
+
+14
+00:00:53,000 --> 00:00:56,910
+Hon gick mellan Stockholm
+och Mariehamn, varje dag.
+
+15
+00:00:57,160 --> 00:01:01,230
+Det här är natten till den 6 april 2014.
+
+16
+00:01:01,260 --> 00:01:04,350
+Alla fyra huvudmotorerna är avstängda.
+
+17
+00:01:04,380 --> 00:01:05,590
+Hon driver.
+
+18
+00:01:06,100 --> 00:01:09,230
+Det sparar bränsle, och folk får sova.
+
+19
+00:01:09,480 --> 00:01:12,650
+Sedan går hon in till
+Mariehamn en kort stund.
+
+20
+00:01:12,680 --> 00:01:15,270
+Annars får man inte sälja billig sprit.
+
+21
+00:01:18,100 --> 00:01:21,970
+Innan jag började forska var
+jag teknisk officer i flottan.
+
+22
+00:01:22,100 --> 00:01:24,110
+Så vi går ner i maskin.
+
+23
+00:01:25,560 --> 00:01:29,250
+Kvart över fyra startar
+två av de fyra stora.
+
+24
+00:01:29,360 --> 00:01:31,110
+Vi går in i en av dem.
+
+25
+00:01:33,380 --> 00:01:35,350
+Det här är en cylinder.
+
+26
+00:01:35,440 --> 00:01:38,010
+Fyra sådana fyller ett badkar.
+
+27
+00:01:47,800 --> 00:01:53,010
+På full fart gör de fyra stora motorerna
+hundra sådana smällar i sekunden.
+
+28
+00:01:53,120 --> 00:01:54,970
+Vart tar allt det vägen?
+
+29
+00:01:58,040 --> 00:02:00,850
+Det här är ett års bränsle.
+
+30
+00:02:01,620 --> 00:02:03,230
+En del blir fart.
+
+31
+00:02:03,320 --> 00:02:06,150
+En del blir el, och varmvatten.
+
+32
+00:02:06,770 --> 00:02:08,690
+Men titta på skorstenen.
+
+33
+00:02:08,720 --> 00:02:10,650
+Och på havet under henne.
+
+34
+00:02:11,520 --> 00:02:14,510
+Nästan hälften försvinner ut som värme.
+
+35
+00:02:14,660 --> 00:02:16,650
+Den ville vi ta vara på.
+
+36
+00:02:20,320 --> 00:02:22,750
+Men värme är lurigt.
+
+37
+00:02:22,800 --> 00:02:26,130
+Säg att strömmen går,
+och du får välja en sak.
+
+38
+00:02:26,160 --> 00:02:31,550
+Ett badkar med varmt vatten,
+eller drygt 4 000 små batterier.
+
+39
+00:02:31,800 --> 00:02:34,290
+Det är lika mycket energi i båda.
+
+40
+00:02:34,500 --> 00:02:37,910
+Med batterierna kan du tända
+lampan och ladda telefonen.
+
+41
+00:02:37,940 --> 00:02:40,230
+Med badkaret kan du bada.
+
+42
+00:02:41,240 --> 00:02:45,270
+Som el är badvattnet värt 240 batterier.
+
+43
+00:02:45,300 --> 00:02:46,450
+Som mest.
+
+44
+00:02:47,940 --> 00:02:50,390
+Energi kan inte förstöras.
+
+45
+00:02:50,540 --> 00:02:52,270
+Men den kan bli ljummen.
+
+46
+00:02:52,900 --> 00:02:56,590
+Och vill du värma badet med diesel
+går det åt knappt sju hekto.
+
+47
+00:02:56,620 --> 00:02:58,690
+Det räknade jag ut i avhandlingen.
+
+48
+00:03:03,250 --> 00:03:06,210
+Men hur körs ett sådant fartyg egentligen?
+
+49
+00:03:06,500 --> 00:03:09,770
+Jag åkte dit fyra gånger
+och hämtade loggen.
+
+50
+00:03:10,660 --> 00:03:12,590
+Det här är ett dygn.
+
+51
+00:03:14,180 --> 00:03:16,810
+Och det här är 319.
+
+52
+00:03:21,400 --> 00:03:23,870
+Dalen i mitten är natten.
+
+53
+00:03:24,040 --> 00:03:26,770
+Samma dal, natt efter natt.
+
+54
+00:03:26,860 --> 00:03:28,450
+Där sover folk.
+
+55
+00:03:30,360 --> 00:03:32,910
+Hon var byggd för 21 knop.
+
+56
+00:03:36,960 --> 00:03:40,170
+Så fort gick hon i sammanlagt sju timmar.
+
+57
+00:03:40,700 --> 00:03:44,510
+Det är som att köpa löparskor
+och gå till brevlådan i dem.
+
+58
+00:03:47,300 --> 00:03:48,950
+Tillbaka till värmen.
+
+59
+00:03:48,980 --> 00:03:52,750
+Den kan koka en vätska,
+och ångan kan göra el.
+
+60
+00:03:52,780 --> 00:03:55,790
+Vi lät datorn prova 112 vätskor.
+
+61
+00:03:55,820 --> 00:03:57,530
+Bensen vann.
+
+62
+00:03:57,560 --> 00:04:00,610
+Det är brandfarligt och mycket giftigt.
+
+63
+00:04:00,680 --> 00:04:03,070
+Datorn hade inga invändningar.
+
+64
+00:04:03,700 --> 00:04:10,010
+Med en enda bra fart som mål kunde
+värmen ge 22 procent av fartygets el.
+
+65
+00:04:10,160 --> 00:04:13,030
+Så som hon verkligen kördes, 16.
+
+66
+00:04:13,060 --> 00:04:14,590
+Siffran blev sämre.
+
+67
+00:04:14,620 --> 00:04:16,030
+Och mindre fel.
+
+68
+00:04:16,640 --> 00:04:18,850
+Det är halva min avhandling.
+
+69
+00:04:18,880 --> 00:04:23,050
+Räkna på nyttan, och på det
+fartyget verkligen gör.
+
+70
+00:04:27,420 --> 00:04:31,230
+På en scen 2015 hade jag en enklare idé.
+
+71
+00:04:31,260 --> 00:04:35,670
+Passagerarna verkade mer
+intresserade av öl än av Finland.
+
+72
+00:04:35,960 --> 00:04:38,630
+Så gör Fjäderholmarna skattefria.
+
+73
+00:04:38,660 --> 00:04:44,210
+Då kan vi fortfarande dansa och dricka
+öl, och spara 90 procent av bränslet.
+
+74
+00:04:48,100 --> 00:04:51,510
+Andra halvan handlar om det
+som inte stod i loggen.
+
+75
+00:04:51,580 --> 00:04:55,070
+Åtta motorer delade på två bränslemätare.
+
+76
+00:04:55,100 --> 00:04:58,750
+Som åtta vänner på restaurang
+som får två notor.
+
+77
+00:04:58,860 --> 00:05:00,410
+Vem drack vad?
+
+78
+00:05:00,720 --> 00:05:02,490
+Jag lät en maskin gissa.
+
+79
+00:05:02,580 --> 00:05:05,970
+Den fick veta hur fel den
+hade, och gissade igen.
+
+80
+00:05:06,000 --> 00:05:07,230
+Och igen.
+
+81
+00:05:08,900 --> 00:05:14,470
+Till slut hade varje motor en egen mätare,
+fast ingen hade skruvat dit någon.
+
+82
+00:05:14,820 --> 00:05:17,850
+Men den kan inte säga hur den tänkte.
+
+83
+00:05:18,200 --> 00:05:19,670
+Du får en siffra.
+
+84
+00:05:19,840 --> 00:05:22,090
+Du får alltid en siffra.
+
+85
+00:05:25,920 --> 00:05:29,230
+Halvvägs fick jag ett
+lockande jobberbjudande.
+
+86
+00:05:29,500 --> 00:05:34,710
+Magnus Genrup fick mig att fortsätta,
+annars hade jag nog aldrig blivit klar.
+
+87
+00:05:35,760 --> 00:05:40,290
+Hemma växte barnen upp med en pappa
+som alltid satt vid en skärm.
+
+88
+00:05:44,360 --> 00:05:47,410
+En motor, en tisdag i december.
+
+89
+00:05:47,800 --> 00:05:50,490
+Den är avstängd, och svalnar.
+
+90
+00:05:53,100 --> 00:05:56,370
+Vid minus 273 tar det stopp.
+
+91
+00:05:56,580 --> 00:05:58,610
+Kallare än så finns inte.
+
+92
+00:06:03,670 --> 00:06:05,780
+Minus 1 006.
+
+93
+00:06:06,990 --> 00:06:09,040
+Givaren mäter ingenting.
+
+94
+00:06:09,330 --> 00:06:10,840
+Men det säger den inte.
+
+95
+00:06:10,950 --> 00:06:14,100
+Den säger en siffra,
+precis som den brukar.
+
+96
+00:06:16,950 --> 00:06:19,300
+Den siffran är ändå snäll.
+
+97
+00:06:19,390 --> 00:06:21,820
+Den är så tokig att man ser den.
+
+98
+00:06:22,590 --> 00:06:24,180
+Minns du AI:n?
+
+99
+00:06:24,230 --> 00:06:27,280
+Den skrev att min data
+inte gick att få tag på.
+
+100
+00:06:27,310 --> 00:06:30,860
+Så den hittade på 30 000 egna mätvärden.
+
+101
+00:06:30,890 --> 00:06:32,500
+Klart att det stämde.
+
+102
+00:06:33,250 --> 00:06:35,020
+Det här är mitt fartyg.
+
+103
+00:06:35,890 --> 00:06:37,960
+Och det här är AI:ns.
+
+104
+00:06:40,250 --> 00:06:42,260
+Där blir det aldrig natt.
+
+105
+00:06:43,390 --> 00:06:46,500
+De riktiga mätvärdena låg öppet på nätet.
+
+106
+00:06:46,530 --> 00:06:47,660
+Hos mig.
+
+107
+00:06:48,630 --> 00:06:50,280
+Och siffran den slog?
+
+108
+00:06:50,310 --> 00:06:51,580
+Den var inte min.
+
+109
+00:06:51,610 --> 00:06:53,000
+Min var högre.
+
+110
+00:06:57,410 --> 00:06:59,900
+Det är lätt att skratta åt en maskin.
+
+111
+00:07:00,120 --> 00:07:04,560
+1877 ritade en astronom kanaler på Mars.
+
+112
+00:07:06,440 --> 00:07:09,820
+1965 flög en rymdsond förbi.
+
+113
+00:07:09,910 --> 00:07:11,700
+Där fanns inga kanaler.
+
+114
+00:07:12,690 --> 00:07:14,960
+Punkterna får vi från världen.
+
+115
+00:07:14,990 --> 00:07:17,040
+Linjerna drar vi själva.
+
+116
+00:07:19,370 --> 00:07:21,120
+Här kunde jag sluta.
+
+117
+00:07:21,170 --> 00:07:24,440
+Maskinen hittar på, och
+doktorn vet bättre.
+
+118
+00:07:25,410 --> 00:07:27,620
+Men minns du badkaret?
+
+119
+00:07:33,050 --> 00:07:35,740
+Knappt sju hekto diesel, sa jag.
+
+120
+00:07:36,590 --> 00:07:37,760
+Det är fel.
+
+121
+00:07:40,030 --> 00:07:41,960
+Det ska vara dubbelt så mycket.
+
+122
+00:07:42,850 --> 00:07:46,440
+Så har det stått i min
+avhandling sedan 2018.
+
+123
+00:07:46,470 --> 00:07:49,520
+Och nyss sa jag det till
+dig utan att blinka.
+
+124
+00:07:51,470 --> 00:07:54,260
+Vi hittade felet när vi
+byggde den här filmen.
+
+125
+00:07:54,290 --> 00:07:59,680
+Jag och en senare version av samma
+AI, nu med riktiga mätvärden.
+
+126
+00:08:10,710 --> 00:08:14,020
+När en avhandling är
+klar spikar man upp den.
+
+127
+00:08:15,890 --> 00:08:20,140
+Min spikade jag upp på ett spant
+från ett gammalt örlogsfartyg.
+
+128
+00:08:22,770 --> 00:08:27,280
+Man jobbar i fem år, och sedan
+bjuder man in folk att leta fel.
+
+129
+00:08:28,510 --> 00:08:31,100
+Tre veckor senare försvarade jag min.
+
+130
+00:08:31,130 --> 00:08:34,600
+Jag hade 64 ganska vanliga bilder.
+
+131
+00:08:35,270 --> 00:08:38,680
+Bild två var en lista över mina egna fel.
+
+132
+00:08:40,290 --> 00:08:42,180
+Badkaret stod inte med.
+
+133
+00:08:44,090 --> 00:08:47,040
+Man slutar inte ha fel
+för att man blir doktor.
+
+134
+00:08:47,070 --> 00:08:50,560
+Man lär sig leta efter
+felen, sina egna först.
+
+135
+00:08:50,590 --> 00:08:53,360
+Och sedan ber man andra leta vidare.
+
+136
+00:08:58,930 --> 00:09:01,840
+Så vad gjorde jag de där fem åren?
+
+137
+00:09:02,010 --> 00:09:03,420
+Jag hade fel.
+
+138
+00:09:03,470 --> 00:09:05,800
+Sedan hade jag lite mindre fel.
+
+139
+00:09:05,830 --> 00:09:07,860
+Jag skulle göra om det direkt.
+
+140
+00:09:10,570 --> 00:09:13,140
+Tre kvart räcker för att få ett svar.
+
+141
+00:09:13,270 --> 00:09:17,140
+Resten gick åt till att ta
+reda på när svaret är fel.
+
+142
+00:09:18,610 --> 00:09:20,980
+AI:n fick tre ord av mig.
+
+143
+00:09:21,010 --> 00:09:23,400
+Själv lärde jag mig tre andra.
+
+144
+00:09:24,390 --> 00:09:27,640
+När jag blev doktor
+visste jag om fyra fel.
+
+145
+00:09:28,310 --> 00:09:31,700
+Felet i badkaret tog åtta år att hitta.
+
+146
+00:09:32,310 --> 00:09:33,680
+Hur många är kvar?
+
+147
+00:09:38,590 --> 00:09:40,140
+Jag vet inte.

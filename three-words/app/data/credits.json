@@ -1,0 +1,60 @@
+{
+ "sv": [
+  [
+   "Avhandlingen",
+   "Reducing ships’ fuel consumption and emissions by learning from data",
+   "Fredrik Ahlgren, Linnéuniversitetet, 2018"
+  ],
+  [
+   "Handledare och mentorer",
+   "Marcus Thern, Magnus Genrup, Cecilia Österman, Maria E. Mondejar, Ann-Charlotte Larsson"
+  ],
+  [
+   "Medförfattare",
+   "Maria E. Mondejar, Magnus Genrup, Marcus Thern, Francesco Baldi, Tuong-Van Nguyen, Karin Andersson"
+  ],
+  [
+   "Fartygets data",
+   "30 622 kvartar ur loggen på M/S Birka Stockholm, 2014",
+   "Gissandet kördes om för filmen, på fartygets egen logg.",
+   "Tack till maskinbesättningen ombord."
+  ],
+  [
+   "Bilderna från 2018",
+   "Från disputationen den 13 december 2018. Några detaljer är övertäckta."
+  ],
+  [
+   "Rösten är en AI-kopia av Fredriks egen.",
+   "Bild, musik och kod är gjorda med Claude och ElevenLabs."
+  ]
+ ],
+ "en": [
+  [
+   "The thesis",
+   "Reducing ships’ fuel consumption and emissions by learning from data",
+   "Fredrik Ahlgren, Linnaeus University, 2018"
+  ],
+  [
+   "Supervisors and mentors",
+   "Marcus Thern, Magnus Genrup, Cecilia Österman, Maria E. Mondejar, Ann-Charlotte Larsson"
+  ],
+  [
+   "Co-authors",
+   "Maria E. Mondejar, Magnus Genrup, Marcus Thern, Francesco Baldi, Tuong-Van Nguyen, Karin Andersson"
+  ],
+  [
+   "Ship data",
+   "30,622 quarter-hours from the log of M/S Birka Stockholm, 2014",
+   "The guessing was run again for this film, on the ship’s own log.",
+   "Thanks to the engine crew on board."
+  ],
+  [
+   "The slides",
+   "From the defence on 13 December 2018. Some details are masked."
+  ],
+  [
+   "The voice is an AI copy of Fredrik’s own.",
+   "Pictures, music and code were made with Claude and ElevenLabs."
+  ]
+ ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Three Words</title>
+<meta name="claude:search" content="A doctoral thesis about how a cruise ship uses its energy, told one more time as an interactive 3D film. A ship at sea, a bathtub, 319 days as a landscape and a reading that cannot exist. With narration, music, captions and scenes to explore, in English and Swedish.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=block">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/ui.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body class="start">
+<canvas id="c" aria-label="The picture" data-asv="Filmens bild" data-aen="The picture"></canvas>
+<div id="overlay" aria-hidden="true"></div>
+<div id="cc" role="status" aria-live="off"></div>
+
+<main id="start">
+  <div class="who"><h1 data-sv="Tre ord" data-en="Three Words">Three Words</h1><p class="what" data-sv="En doktorsavhandling, en gång till" data-en="A doctoral thesis, one more time">A doctoral thesis, one more time</p><p class="av">Fredrik Ahlgren</p></div>
+  <div class="go">
+    <button id="play" class="main"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.6v14.8L17.4 10z"/></svg><span data-sv="Spela filmen" data-en="Play the film">Play the film</span></button>
+    <button id="present"><span data-sv="Presentera själv" data-en="Present it yourself">Present it yourself</span></button>
+    <button id="explore"><span data-sv="Utforska" data-en="Explore">Explore</span></button>
+    <button id="diff"><span data-sv="2018 mot i dag" data-en="2018 and today">2018 and today</span></button>
+  </div>
+  <div class="load"><i id="bar"></i></div>
+  <p id="info"></p>
+</main>
+
+<header id="top"><button id="lang" title="Svenska"><span>Svenska</span></button></header>
+
+<footer id="ctl" aria-label="Player" data-asv="Spelare" data-aen="Player">
+  <button id="pp" aria-label="Play or pause" data-asv="Spela eller pausa" data-aen="Play or pause"><svg class="i-play" viewBox="0 0 20 20"><path d="M5 2.6v14.8L17.4 10z"/></svg><svg class="i-pause" viewBox="0 0 20 20"><path d="M4.5 3h4v14h-4zM11.5 3h4v14h-4z"/></svg></button>
+  <div id="tl" role="slider" tabindex="0" aria-label="Timeline" data-asv="Tidslinje" data-aen="Timeline" aria-valuemin="0"><div id="tk"></div><div id="tp"></div><div id="tt"></div></div>
+  <output id="tm">0:00</output>
+  <button id="bd" class="txt" aria-pressed="false" aria-label="Show the slide from 2018 beside it" data-asv="Visa bilden från 2018 bredvid" data-aen="Show the slide from 2018 beside it">2018</button>
+  <button id="bx" class="txt"></button>
+  <button id="bk" class="txt" data-sv="Kapitel" data-en="Chapters">Chapters</button>
+  <button id="bc" class="txt" data-sv="Text" data-en="Captions" aria-pressed="true">Captions</button>
+  <button id="bm" aria-label="Sound off or on" data-asv="Ljud av eller på" data-aen="Sound off or on"><svg viewBox="0 0 20 20"><path d="M3 7.5h3.2L10.5 4v12L6.200 12.500H3z"/><path class="wv" d="M13 7.200a4 4 0 0 1 0 5.600M15.200 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round"/></svg></button>
+  <button id="bf" aria-label="Full screen" data-asv="Helskärm" data-aen="Full screen"><svg viewBox="0 0 20 20"><path d="M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5" fill="none" stroke="currentColor" stroke-width="1.600"/></svg></button>
+</footer>
+
+<aside id="panel" hidden></aside>
+<aside id="notes" hidden></aside>
+<nav id="chap" hidden></nav>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
